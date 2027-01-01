@@ -60,6 +60,7 @@
 - [Fast load times | web.dev](https://web.dev/fast/)
 - 🇰🇷[브라우저는 어떻게 동작하는가? | naver D2](https://d2.naver.com/helloworld/59361)
 - 🇰🇷[웹페이지의 로딩과 렌더링 성능 최적화 | TOAST UI](https://ui.toast.com/fe-guide/ko_PERFORMANCE/)
+- [BotsTest AI Lab](https://ai.botstest.com/) - Interactive browser 3D physics and robotics simulator combining MuJoCo 4.2.0 WASM, Rapier3D WASM, and Cannon-es with Three.js WebGL rendering across 74 robot models and 35 scenes
 
 ### Font
 
